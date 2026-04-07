@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+geopy
+pyswisseph
+opencv-python-headless
+numpy
+groq
+Pillow
